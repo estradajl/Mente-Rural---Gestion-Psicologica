@@ -1,0 +1,7 @@
+{
+  "name": "MenteRural v3 - Gestión Psicológica Rural",
+  "description": "Sistema profesional de campo con integridad referencial, gestión de inscripción y asistencia basada en ejecución real con reportes 2026-2030.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
